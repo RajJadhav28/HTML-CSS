@@ -1,0 +1,14 @@
+<html>
+<head>
+<title> Login Form</title>
+</head>
+<h2>Login Form</h2>
+<body bgcolor='Pink'>
+<form>
+Username:<input type='text' placeholder='Username'><br><br>
+Password:<input type='password' placeholder='Password'><br>
+<input type=Submit value='Submit' name='Submit'>
+<input type=reset value='Clear' name='Clear'>
+</form>
+</head>
+</html>
